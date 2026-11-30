@@ -1,6 +1,7 @@
 # @cto.af/random
 
-Description
+Utilities for generating random numbers, selecting a random item from an
+array, etc.
 
 ## Installation
 
