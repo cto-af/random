@@ -14,7 +14,8 @@ export type RandBytes = (size: number, reason: string) => Uint8Array;
  * @returns Random bytes.
  */
 export const randBytes: RandBytes = (
-  size: number, reason: string
+  size: number,
+  reason: string
 ): Uint8Array => {
   assert(reason);
   const array = new Uint8Array(size);
